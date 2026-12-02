@@ -8,16 +8,16 @@
 
 <title>Olieplan | Consultoria Financeira, FP&A e Planejamento Estratégico</title>
 
-<meta name="description" content="Consultoria financeira e estratégica para PMEs. Planejamento financeiro, FP&A, controladoria, dados e mentoria executiva para decisões seguras e crescimento sustentável.">
+<meta name="description" content="Consultoria financeira, estratégica e de dados para pequenas, médias e grandes empresas. Planejamento, KPIs, programação, bancos de dados e melhoria de processos.">
 
-<meta name="keywords" content="consultoria financeira, planejamento financeiro, FP&A, controladoria, consultoria estratégica, dados financeiros, mentoria executiva, PME">
+<meta name="keywords" content="consultoria financeira, planejamento financeiro, FP&A, controladoria, consultoria estratégica, dados, programação, banco de dados, KPIs, automação, melhoria de processos">
 
 <meta name="author" content="Olieplan Consultoria">
 <meta name="theme-color" content="#080808">
 
 <!-- ================= FONTS ================= -->
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 /* RESET */
 * {
@@ -35,16 +35,14 @@ body {
     overflow-x: hidden;
     background-color: #080808;
     color: #f5f2ec;
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
     line-height: 1.65;
 }
 
 /* ================= HERO ================= */
 .hero {
     min-height: min(760px, calc(100svh - 72px));
-    background:
-        radial-gradient(ellipse at 50% 30%, rgba(174, 128, 54, 0.13), transparent 48%),
-        linear-gradient(145deg, #0d0d0d, #050505 72%);
+    background: #000;
 }
 
 .overlay {
@@ -61,14 +59,15 @@ body {
     max-width: 340px;
     width: 100%;
     margin-bottom: 18px;
+    mix-blend-mode: screen;
 }
 
 .hero h1 {
-    font-family: 'Playfair Display', serif;
     max-width: 900px;
     color: #ae8036;
     font-size: clamp(2rem, 4.5vw, 3.5rem);
-    letter-spacing: 0.02em;
+    font-weight: 600;
+    letter-spacing: -0.035em;
     line-height: 1.2;
     margin-bottom: 18px;
 }
@@ -115,7 +114,7 @@ body {
 
 .brand-link {
     color: #ae8036;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
     font-size: 1.25rem;
     font-weight: 700;
     letter-spacing: 0.12em;
@@ -125,7 +124,7 @@ body {
 .brand-link span {
     display: block;
     color: #ccc;
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
     font-size: 0.58rem;
     font-weight: 400;
     letter-spacing: 0.16em;
@@ -207,9 +206,10 @@ main section {
 }
 
 .services h2 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
     font-size: clamp(1.8rem, 4vw, 2.5rem);
     color: #ae8036;
+    font-weight: 600;
     line-height: 1.2;
 }
 
@@ -254,8 +254,9 @@ main section {
 .service-card h3 {
     color: #ae8036;
     margin: 0 0 10px;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
     font-size: 1.22rem;
+    font-weight: 600;
     line-height: 1.3;
 }
 
@@ -274,9 +275,10 @@ main section {
 
 .about h2 {
     color: #ae8036;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
     margin-bottom: 22px;
     font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 600;
     line-height: 1.2;
 }
 
@@ -295,10 +297,11 @@ main section {
 
 .cta h2 {
     color: #ae8036;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
     max-width: 760px;
     margin: 0 auto;
     font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 600;
     line-height: 1.2;
 }
 
@@ -338,8 +341,9 @@ main section {
 .contact h2 {
     color: #ae8036;
     margin-bottom: 15px;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
     font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 600;
 }
 
 .contact p {
@@ -439,15 +443,26 @@ footer {
 }
 
 .tech-photo {
+    position: relative;
+    width: 190px;
+    height: 190px;
     flex-shrink: 0;
+}
+
+.tech-photo::after {
+    position: absolute;
+    inset: 6%;
+    border: 3px solid #ae8036;
+    border-radius: 50%;
+    content: "";
+    pointer-events: none;
 }
 
 .tech-photo img {
     width: 190px;
     height: 190px;
-    border-radius: 50%;
     object-fit: cover;
-    border: 3px solid #ae8036;
+    clip-path: circle(43% at 50% 50%);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -613,7 +628,7 @@ footer {
 <header id="inicio" class="hero">
     <div class="overlay">
         <img src="dda135e2-1b3f-4c8e-a15b-57e2f3f6a581.jfif" class="logo" alt="Logo principal OLIE <PLAN>">
-        <h1>Consultoria Financeira &amp; Estratégica</h1>
+        <h1>Consultoria Financeira e Estratégica</h1>
         <p> Ajudamos pequenas e médias empresas a estruturar suas finanças,
             tomar decisões estratégicas e crescer com previsibilidade,
             controle e visão de longo prazo.
@@ -633,6 +648,8 @@ footer {
     <p class="sub">
         Atuamos lado a lado com gestores e empreendedores que precisam
         transformar números em decisões e estratégia em resultado.
+        Apoiamos pequenas, médias e grandes empresas com soluções adaptadas
+        às necessidades e ao momento de cada negócio.
     </p>
 
     <div class="service-grid">
@@ -659,7 +676,7 @@ footer {
 
         <div class="service-card" data-step="05">
             <h3>Consultoria de Dados</h3>
-            <p>Dados organizados e transformados em inteligência estratégica.</p>
+            <p>Organização, análise e integração de dados para transformar informações em inteligência estratégica.</p>
         </div>
 
         <div class="service-card" data-step="06">
@@ -669,7 +686,22 @@ footer {
 
         <div class="service-card" data-step="07">
             <h3>Dashboards Personalizados</h3>
-            <p>Acompanhamento de KPI's de sua necessidade.</p>
+            <p>Definição e acompanhamento de KPIs relevantes, com painéis visuais alinhados aos objetivos do negócio.</p>
+        </div>
+
+        <div class="service-card" data-step="08">
+            <h3>Criação de Bancos de Dados</h3>
+            <p>Modelagem, criação e organização de bancos de dados para estruturar informações e facilitar consultas.</p>
+        </div>
+
+        <div class="service-card" data-step="09">
+            <h3>Programação e Automação</h3>
+            <p>Desenvolvimento de scripts e soluções sob medida para automatizar tarefas e integrar fluxos de trabalho.</p>
+        </div>
+
+        <div class="service-card" data-step="10">
+            <h3>Melhoria de Processos</h3>
+            <p>Mapeamento de rotinas e identificação de melhorias práticas, adequadas à realidade de cada empresa.</p>
         </div>
 
     </div>
